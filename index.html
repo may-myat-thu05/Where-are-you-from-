@@ -1,0 +1,1989 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Grade 6 English - ASEAN Vocabulary</title>
+
+<style>
+*{
+    box-sizing:border-box;
+}
+
+:root{
+    --primary:#5b4bdb;
+    --secondary:#00a8cc;
+    --gold:#f5b942;
+    --bg:#eef4ff;
+    --card:#ffffff;
+    --text:#172033;
+    --muted:#64748b;
+}
+
+body{
+    margin:0;
+    font-family:Arial,Segoe UI,sans-serif;
+    color:var(--text);
+    background:
+    radial-gradient(circle at 10% 10%,#dff7ff,transparent 25%),
+    radial-gradient(circle at 90% 20%,#eee4ff,transparent 30%),
+    var(--bg);
+    transition:.4s;
+}
+
+/* DARK MODE */
+body.dark{
+    --bg:#0c1222;
+    --card:#151e33;
+    --text:#f4f7ff;
+    --muted:#aab5ca;
+}
+
+/* HEADER */
+header{
+    position:relative;
+    overflow:hidden;
+    padding:60px 20px 80px;
+    text-align:center;
+    color:white;
+    background:
+    linear-gradient(135deg,#4936b7,#087ea4,#00b4a5);
+}
+
+header:before,
+header:after{
+    content:"";
+    position:absolute;
+    border-radius:50%;
+    background:#ffffff20;
+    animation:float 7s infinite ease-in-out;
+}
+
+header:before{
+    width:260px;
+    height:260px;
+    left:-70px;
+    top:-100px;
+}
+
+header:after{
+    width:330px;
+    height:330px;
+    right:-100px;
+    bottom:-170px;
+}
+
+@keyframes float{
+    50%{
+        transform:translateY(25px) rotate(15deg);
+    }
+}
+
+header h1{
+    position:relative;
+    z-index:2;
+    font-size:clamp(32px,7vw,60px);
+    margin:10px;
+    text-shadow:0 8px 20px #0005;
+}
+
+header p{
+    position:relative;
+    z-index:2;
+    font-size:18px;
+}
+
+.badge{
+    display:inline-block;
+    padding:8px 15px;
+    border-radius:30px;
+    background:#ffffff25;
+    border:1px solid #ffffff55;
+}
+
+/* NAVIGATION */
+nav{
+    position:sticky;
+    top:0;
+    z-index:20;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:8px;
+    padding:10px;
+    background:#ffffffdd;
+    backdrop-filter:blur(12px);
+    box-shadow:0 5px 20px #0002;
+}
+
+body.dark nav{
+    background:#10182bdd;
+}
+
+nav button{
+    border:0;
+    padding:10px 15px;
+    border-radius:20px;
+    background:transparent;
+    color:var(--text);
+    font-weight:bold;
+    cursor:pointer;
+}
+
+nav button:hover{
+    background:#e0e7ff;
+}
+
+/* MAIN */
+main{
+    max-width:1250px;
+    margin:auto;
+    padding:20px;
+}
+
+section{
+    background:var(--card);
+    margin:25px 0;
+    padding:25px;
+    border-radius:25px;
+    box-shadow:0 15px 40px #00000015;
+}
+
+h2{
+    color:var(--primary);
+}
+
+/* SEARCH */
+.toolbar{
+    display:grid;
+    grid-template-columns:1fr auto auto;
+    gap:10px;
+    padding:15px;
+    border-radius:18px;
+    background:var(--card);
+    box-shadow:0 10px 25px #0002;
+}
+
+input,select{
+    width:100%;
+    padding:13px;
+    border-radius:12px;
+    border:1px solid #cbd5e1;
+    font-size:15px;
+    background:var(--card);
+    color:var(--text);
+}
+
+.btn{
+    border:0;
+    padding:12px 17px;
+    border-radius:12px;
+    background:var(--primary);
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 20px #0003;
+}
+
+/* COUNTRY GRID */
+.country-grid{
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(310px,1fr));
+    gap:25px;
+    margin-top:25px;
+}
+
+/* COUNTRY CARD */
+.country-card{
+    overflow:hidden;
+    border-radius:25px;
+    background:var(--card);
+    border:1px solid #e2e8f0;
+    box-shadow:0 12px 30px #0002;
+    transition:.4s;
+}
+
+.country-card:hover{
+    transform:translateY(-10px) scale(1.01);
+    box-shadow:0 25px 50px #0003;
+}
+
+.card-title{
+    padding:20px;
+    color:white;
+    background:
+    linear-gradient(135deg,
+    var(--primary),
+    var(--secondary));
+}
+
+.card-title h3{
+    font-size:24px;
+    margin:5px 0;
+}
+
+/* FLAG */
+.flag-box{
+    margin:15px;
+    height:160px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#f8fafc;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.flag-box img{
+    max-width:90%;
+    max-height:125px;
+    object-fit:contain;
+    filter:drop-shadow(0 8px 8px #0003);
+    transition:.5s;
+}
+
+.flag-box img:hover{
+    transform:scale(1.12) rotate(2deg);
+}
+
+/* TABS */
+.tabs{
+    display:flex;
+    gap:5px;
+    padding:10px;
+    background:#f1f5f9;
+}
+
+body.dark .tabs{
+    background:#0f172a;
+}
+
+.tabs button{
+    flex:1;
+    padding:10px 5px;
+    border:0;
+    border-radius:10px;
+    background:transparent;
+    cursor:pointer;
+    color:var(--text);
+    font-weight:bold;
+}
+
+.tabs button.active{
+    background:var(--primary);
+    color:white;
+}
+
+/* PANEL */
+.panel{
+    padding:18px;
+    text-align:center;
+    min-height:280px;
+}
+
+.visual{
+    height:170px;
+    border-radius:18px;
+    overflow:hidden;
+    margin-bottom:12px;
+    background:
+    linear-gradient(135deg,#dbeafe,#ede9fe);
+}
+
+.visual img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:.5s;
+}
+
+.visual img:hover{
+    transform:scale(1.08);
+}
+
+.panel h4{
+    font-size:23px;
+    margin:8px;
+}
+
+.explore{
+    width:calc(100% - 30px);
+    margin:0 15px 18px;
+}
+
+/* FLIP CARD */
+.flash-grid{
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.flashcard{
+    height:230px;
+    perspective:1000px;
+    cursor:pointer;
+}
+
+.flash-inner{
+    height:100%;
+    position:relative;
+    transition:.8s;
+    transform-style:preserve-3d;
+}
+
+.flashcard.flipped .flash-inner{
+    transform:rotateY(180deg);
+}
+
+.face{
+    position:absolute;
+    inset:0;
+    backface-visibility:hidden;
+    border-radius:22px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+    box-shadow:0 15px 35px #0002;
+}
+
+.front{
+    background:
+    linear-gradient(145deg,#ffffff,#e0e7ff);
+}
+
+.back{
+    background:
+    linear-gradient(145deg,#dff7ff,#eee4ff);
+    transform:rotateY(180deg);
+}
+
+body.dark .front,
+body.dark .back{
+    background:#1b2945;
+}
+
+/* QUIZ */
+.question{
+    padding:18px;
+    margin:15px 0;
+    border-radius:18px;
+    border:1px solid #dbe3ef;
+}
+
+.answer{
+    display:block;
+    width:100%;
+    margin:7px 0;
+    text-align:left;
+}
+
+.correct{
+    background:#22c55e !important;
+}
+
+.wrong{
+    background:#ef4444 !important;
+}
+
+.progress{
+    height:15px;
+    background:#e2e8f0;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.progress-bar{
+    width:0%;
+    height:100%;
+    background:
+    linear-gradient(90deg,
+    var(--primary),
+    var(--secondary));
+    transition:1s;
+}
+
+.score{
+    text-align:center;
+    font-size:25px;
+    font-weight:bold;
+    margin:15px;
+}
+
+/* PARTICLES / CELEBRATION ANIMATION */
+.particle {
+    position: fixed;
+    top: -10px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    z-index: 9999;
+    pointer-events: none;
+    animation: fall 2.5s linear forwards;
+}
+
+@keyframes fall {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(105vh) rotate(720deg);
+        opacity: 0;
+    }
+}
+/* RESPONSIVE */
+@media(max-width:700px){
+    .toolbar{
+        grid-template-columns:1fr;
+    }
+
+    section{
+        padding:17px;
+    }
+
+    .country-grid{
+        grid-template-columns:1fr;
+    }
+}
+  /* =====================================================
+   QUICK VOCABULARY GAME - CREATIVE DESIGN
+   ===================================================== */
+
+.quick-game{
+    background:
+        linear-gradient(135deg,#eef2ff,#ecfeff,#fef3c7);
+    border-radius:25px;
+    padding:25px;
+    margin-top:25px;
+    box-shadow:0 15px 40px rgba(0,0,0,.12);
+    position:relative;
+    overflow:hidden;
+}
+
+.quick-game::before{
+    content:"";
+    position:absolute;
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    background:#ffffff55;
+    top:-80px;
+    right:-50px;
+    animation:floatBubble 5s infinite ease-in-out;
+}
+
+.quick-game::after{
+    content:"✨";
+    position:absolute;
+    font-size:45px;
+    right:25px;
+    bottom:15px;
+    animation:starRotate 4s infinite;
+}
+
+@keyframes floatBubble{
+    50%{
+        transform:translateY(25px) scale(1.1);
+    }
+}
+
+@keyframes starRotate{
+    50%{
+        transform:rotate(25deg) scale(1.2);
+    }
+}
+
+.quick-title{
+    text-align:center;
+    color:#4338ca;
+    font-size:28px;
+    margin-bottom:10px;
+}
+
+.quick-subtitle{
+    text-align:center;
+    color:#64748b;
+}
+
+.quick-cards{
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(200px,1fr));
+    gap:18px;
+    margin-top:20px;
+}
+
+.quick-card{
+    background:white;
+    padding:22px;
+    border-radius:20px;
+    text-align:center;
+    cursor:pointer;
+    border:3px solid transparent;
+    box-shadow:0 10px 25px rgba(0,0,0,.1);
+    transition:.4s;
+    position:relative;
+    overflow:hidden;
+}
+
+.quick-card:hover{
+    transform:translateY(-10px) rotate(1deg);
+    border-color:#6366f1;
+    box-shadow:0 20px 35px rgba(79,70,229,.25);
+}
+
+.quick-card .big-emoji{
+    font-size:55px;
+    display:block;
+    animation:bounceIcon 2s infinite;
+}
+
+@keyframes bounceIcon{
+    50%{
+        transform:translateY(-8px);
+    }
+}
+
+.quick-answer{
+    max-height:0;
+    overflow:hidden;
+    opacity:0;
+    transition:.5s;
+}
+
+.quick-card.show .quick-answer{
+    max-height:150px;
+    opacity:1;
+    margin-top:12px;
+}
+
+.quick-correct{
+    animation:correctPop .6s;
+}
+
+@keyframes correctPop{
+    50%{
+        transform:scale(1.08);
+        background:#dcfce7;
+    }
+}
+
+
+/* =====================================================
+   ASSESSMENT DESIGN
+   ===================================================== */
+
+.assessment-box{
+    background:
+    linear-gradient(135deg,#312e81,#4f46e5,#0891b2);
+    padding:30px;
+    border-radius:28px;
+    color:white;
+    box-shadow:0 20px 50px rgba(49,46,129,.35);
+    position:relative;
+    overflow:hidden;
+}
+
+.assessment-box::before{
+    content:"🎯";
+    position:absolute;
+    font-size:130px;
+    opacity:.08;
+    right:-20px;
+    top:-30px;
+    transform:rotate(15deg);
+}
+
+.assessment-heading{
+    text-align:center;
+    font-size:30px;
+    margin-bottom:8px;
+}
+
+.question-card{
+    background:white;
+    color:#172033;
+    border-radius:20px;
+    padding:20px;
+    margin:18px 0;
+    box-shadow:0 10px 25px #0003;
+    transition:.4s;
+}
+
+.question-card:hover{
+    transform:translateX(5px);
+}
+
+.question-number{
+    display:inline-flex;
+    width:38px;
+    height:38px;
+    border-radius:50%;
+    background:#4f46e5;
+    color:white;
+    align-items:center;
+    justify-content:center;
+    font-weight:bold;
+    margin-right:8px;
+}
+
+.quiz-option{
+    display:block;
+    width:100%;
+    padding:13px;
+    margin:8px 0;
+    border:2px solid #e2e8f0;
+    border-radius:12px;
+    background:#f8fafc;
+    cursor:pointer;
+    text-align:left;
+    transition:.3s;
+}
+
+.quiz-option:hover{
+    border-color:#6366f1;
+    background:#eef2ff;
+    transform:translateX(5px);
+}
+
+.quiz-option.correct{
+    background:#dcfce7 !important;
+    color:#166534 !important;
+    border:3px solid #22c55e !important;
+    font-weight:bold;
+    animation:correctAnswer .5s;
+}
+
+.quiz-option.wrong{
+    background:#fee2e2 !important;
+    color:#991b1b !important;
+    border:3px solid #ef4444 !important;
+    font-weight:bold;
+}
+
+.quiz-option:disabled{
+    cursor:default;
+    opacity:1;
+}
+
+@keyframes correctAnswer{
+    50%{
+        transform:scale(1.03);
+    }
+}
+
+@keyframes wrongAnswer{
+    25%{transform:translateX(-6px)}
+    50%{transform:translateX(6px)}
+    75%{transform:translateX(-4px)}
+}
+
+.score-board{
+    background:#ffffff22;
+    border:1px solid #ffffff44;
+    border-radius:20px;
+    padding:20px;
+    text-align:center;
+    margin:20px 0;
+}
+
+.score-number{
+    font-size:42px;
+    font-weight:bold;
+}
+
+.score-message{
+    font-size:20px;
+    margin-top:5px;
+}
+
+.progress-container{
+    height:16px;
+    background:#ffffff33;
+    border-radius:20px;
+    overflow:hidden;
+    margin:15px 0;
+}
+
+.progress-fill{
+    height:100%;
+    width:0%;
+    background:linear-gradient(90deg,#facc15,#4ade80);
+    border-radius:20px;
+    transition:1s;
+}
+
+
+/* =====================================================
+   CREATIVE TASK DESIGN
+   ===================================================== */
+
+.creative-task{
+    background:
+    radial-gradient(circle at top left,#fef3c7,transparent 35%),
+    linear-gradient(135deg,#f5f3ff,#ecfeff);
+    border-radius:28px;
+    padding:28px;
+    box-shadow:0 18px 45px #0002;
+    position:relative;
+    overflow:hidden;
+}
+
+.creative-task h2{
+    text-align:center;
+    font-size:30px;
+}
+
+.creation-intro{
+    text-align:center;
+    color:#475569;
+}
+
+.creation-grid{
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(220px,1fr));
+    gap:18px;
+    margin:20px 0;
+}
+
+.creation-step{
+    background:white;
+    border-radius:20px;
+    padding:20px;
+    text-align:center;
+    box-shadow:0 8px 20px #0002;
+    transition:.4s;
+}
+
+.creation-step:hover{
+    transform:translateY(-8px);
+}
+
+.creation-icon{
+    font-size:50px;
+    display:block;
+    margin-bottom:8px;
+}
+
+.creation-form{
+    background:white;
+    padding:25px;
+    border-radius:22px;
+    box-shadow:0 10px 30px #0002;
+}
+
+.creation-result{
+    margin-top:25px;
+    padding:25px;
+    border-radius:25px;
+    background:
+    linear-gradient(135deg,#ffffff,#eef2ff);
+    border:3px dashed #6366f1;
+    text-align:center;
+    display:none;
+    animation:cardAppear .7s ease;
+}
+
+@keyframes cardAppear{
+    from{
+        opacity:0;
+        transform:scale(.7) rotate(-3deg);
+    }
+    to{
+        opacity:1;
+        transform:scale(1) rotate(0);
+    }
+}
+
+.country-result-flag{
+    font-size:70px;
+}
+
+.creation-result h3{
+    font-size:30px;
+    color:#4338ca;
+}
+
+.fact-box{
+    padding:15px;
+    border-radius:15px;
+    background:#fef3c7;
+    margin:10px 0;
+}
+
+.present-box{
+    padding:15px;
+    border-radius:15px;
+    background:#dcfce7;
+    margin:10px 0;
+}
+
+@media(max-width:600px){
+
+    .quick-cards,
+    .creation-grid{
+        grid-template-columns:1fr;
+    }
+
+    .assessment-box,
+    .creative-task{
+        padding:18px;
+    }
+}
+    /* BEAUTIFUL STUDENT INFORMATION */
+.student-info{
+    position:relative;
+    overflow:hidden;
+    text-align:center;
+    padding:35px 20px 30px;
+    margin:0;
+    color:white;
+    background:
+        linear-gradient(135deg,
+        #312e81 0%,
+        #4f46e5 45%,
+        #0891b2 100%);
+    box-shadow:0 12px 30px rgba(49,46,129,.25);
+}
+
+/* Decorative circles */
+.student-info::before{
+    content:"";
+    position:absolute;
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    background:#ffffff18;
+    left:-60px;
+    top:-80px;
+}
+
+.student-info::after{
+    content:"";
+    position:absolute;
+    width:220px;
+    height:220px;
+    border-radius:50%;
+    background:#ffffff15;
+    right:-80px;
+    bottom:-120px;
+}
+
+.student-info .college{
+    position:relative;
+    z-index:2;
+    font-size:clamp(25px,5vw,40px);
+    font-weight:800;
+    margin:0 0 18px;
+    letter-spacing:.5px;
+    text-shadow:0 5px 15px #0004;
+}
+
+.student-info .student-details{
+    position:relative;
+    z-index:2;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:12px;
+    max-width:850px;
+    margin:auto;
+}
+
+.student-info .info-card{
+    min-width:180px;
+    padding:12px 20px;
+    border-radius:18px;
+    background:#ffffff20;
+    border:1px solid #ffffff40;
+    backdrop-filter:blur(10px);
+    box-shadow:0 8px 20px #0002;
+    transition:.3s;
+}
+
+.student-info .info-card:hover{
+    transform:translateY(-5px);
+    background:#ffffff30;
+}
+
+.student-info .label{
+    display:block;
+    font-size:12px;
+    text-transform:uppercase;
+    letter-spacing:1.5px;
+    opacity:.75;
+    margin-bottom:4px;
+}
+
+.student-info .value{
+    font-size:17px;
+    font-weight:bold;
+}
+
+.student-info .college-icon{
+    position:relative;
+    z-index:2;
+    font-size:45px;
+    margin-bottom:8px;
+    animation:collegeFloat 3s infinite ease-in-out;
+}
+
+@keyframes collegeFloat{
+    50%{
+        transform:translateY(-7px);
+    }
+}
+
+@media(max-width:600px){
+
+    .student-info{
+        padding:28px 12px;
+    }
+
+    .student-info .college{
+        font-size:25px;
+    }
+
+    .student-info .student-details{
+        flex-direction:column;
+        align-items:stretch;
+    }
+
+    .student-info .info-card{
+        min-width:0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- BEAUTIFUL STUDENT INFORMATION -->
+<div class="student-info">
+
+    <div class="college-icon">
+        🎓
+    </div>
+
+    <div class="college">
+        Pathein Education Degree College
+    </div>
+
+    <div class="student-details">
+
+        <div class="info-card">
+            <span class="label">Batch</span>
+            <span class="value">Batch-3</span>
+        </div>
+
+        <div class="info-card">
+            <span class="label">Student Name</span>
+            <span class="value">Ma May Myat Thu</span>
+        </div>
+
+        <div class="info-card">
+            <span class="label">Section</span>
+            <span class="value">Section - 1</span>
+        </div>
+
+        <div class="info-card">
+            <span class="label">Student ID</span>
+            <span class="value">4-EDU(22)-31</span>
+        </div>
+
+    </div>
+
+</div>
+
+<header>
+
+<div class="badge">📚 GRADE 6 ENGLISH</div>
+
+<h1>🌏 Where are you from?</h1>
+
+<p>
+Interactive Vocabulary Learning
+</p>
+
+<p>
+🏳️ Country &nbsp; • &nbsp;
+🏙️ Capital &nbsp; • &nbsp;
+🧑 Nationality
+</p>
+
+</header>
+
+
+<nav>
+
+<button onclick="scrollToID('vocabulary')">
+🌏 Vocabulary
+</button>
+
+<button onclick="scrollToID('flashcards')">
+🃏 Flashcards
+</button>
+
+<button onclick="scrollToID('assessment')">
+🎯 Assessment
+</button>
+
+<button onclick="toggleDark()">
+🌙 Dark Mode
+</button>
+
+<button onclick="celebrate()">
+🎉 Celebrate
+</button>
+
+</nav>
+
+
+<main>
+
+<section id="vocabulary">
+
+<h2>
+🌏 ASEAN Vocabulary Explorer
+</h2>
+
+<div class="toolbar">
+
+<option value="Let's go!">
+Let's go!
+</option>
+</select>
+</div>
+
+
+<div class="country-grid" id="countryGrid"></div>
+
+</section>
+
+
+<section id="flashcards">
+
+<h2>
+🃏 Flip & Learn Flashcards
+</h2>
+
+
+<div class="flash-grid" id="flashGrid"></div>
+
+</section>
+
+
+<section id="assessment">
+
+<h2>
+🎯 Interactive Vocabulary Assessment
+</h2>
+
+<div class="progress">
+<div class="progress-bar" id="progress"></div>
+</div>
+
+<div id="quiz"></div>
+
+<div class="score" id="score">
+Score: 0 / 10
+</div>
+
+<button class="btn" onclick="resetQuiz()">
+🔄 Reset
+</button>
+
+<button class="btn" onclick="celebrate()">
+🎉 Finish
+</button>
+
+</section>
+
+</main>
+    
+<script>
+/* COUNTRY DATA */
+const countries = [
+    { name:"Brunei Darussalam", flag:"bn", nationality:"Bruneian", capital:"Bandar Seri Begawan", cityEmoji:"🏙️", peopleEmoji:"🧑🏻", emoji:"🇧🇳", flagImage:"images/b.jpg", capitalImage:"1.jpg", peopleImage:"images/bp.jpg" },
+    { name:"Cambodia", flag:"kh", nationality:"Cambodian", capital:"Phnom Penh", cityEmoji:"🏛️", peopleEmoji:"🧑🏻", emoji:"🇰🇭", flagImage:"images/Cam.jpg", capitalImage:"images/ph.jpg", peopleImage:"images/c.jpg" },
+    { name:"Indonesia", flag:"id", nationality:"Indonesian", capital:"Jakarta", cityEmoji:"🌆", peopleEmoji:"🧑🏽", emoji:"🇮🇩", flagImage:"images/Indo.jpg", capitalImage:"images/j.jpg", peopleImage:"images/ind.jpg" },
+    { name:"Lao PDR", flag:"la", nationality:"Laotian", capital:"Vientiane", cityEmoji:"🏯", peopleEmoji:"🧑🏻", emoji:"🇱🇦", flagImage:"images/Lao.jpg", capitalImage:"images/v.jpg", peopleImage:"images/la.jpg" },
+    { name:"Malaysia", flag:"my", nationality:"Malaysian", capital:"Kuala Lumpur", cityEmoji:"🏙️", peopleEmoji:"🧑🏽", emoji:"🇲🇾", flagImage:"images/M.jpg", capitalImage:"images/k.jpg", peopleImage:"images/ma.jpg" },
+    { name:"Myanmar", flag:"mm", nationality:"Myanmar", capital:"Nay Pyi Taw", cityEmoji:"🏛️", peopleEmoji:"🧑🏻", emoji:"🇲🇲", flagImage:"images/My.jpg", capitalImage:"images/n.jpg", peopleImage:"images/myan.jpg" },
+    { name:"The Philippines", flag:"ph", nationality:"Filipino", capital:"Manila", cityEmoji:"🌇", peopleEmoji:"🧑🏽", emoji:"🇵🇭", flagImage:"images/Phi.jpg", capitalImage:"images/mani.jpg", peopleImage:"images/fi.jpg" },
+    { name:"Singapore", flag:"sg", nationality:"Singaporean", capital:"Singapore", cityEmoji:"🌆", peopleEmoji:"🧑🏻", emoji:"🇸🇬", flagImage:"images/Sing.jpg", capitalImage:"images/sin.jpg", peopleImage:"images/singapo.jpg" },
+    { name:"Thailand", flag:"th", nationality:"Thai", capital:"Bangkok", cityEmoji:"🏙️", peopleEmoji:"🧑🏻", emoji:"🇹🇭", flagImage:"images/Tha.jpg", capitalImage:"images/ban.jpg", peopleImage:"images/thai.jpg" },
+    { name:"Vietnam", flag:"vn", nationality:"Vietnamese", capital:"Hanoi", cityEmoji:"🏯", peopleEmoji:"🧑🏻", emoji:"🇻🇳", flagImage:"images/Vie.jpg", capitalImage:"images/hanoi.jpg", peopleImage:"images/vietnam.jpg" }
+];
+
+/* CREATE COUNTRY CARDS */
+function createCards() {
+    let grid = document.getElementById("countryGrid");
+    if(!grid) return;
+    grid.innerHTML = "";
+    countries.forEach((c, i) => {
+        let card = document.createElement("div");
+        card.className = "country-card";
+        card.innerHTML = `
+            <div class="card-title">
+                <small>COUNTRY ${i+1}</small>
+                <h3>${c.emoji} ${c.name}</h3>
+                <p>${c.nationality} • ${c.capital}</p>
+            </div>
+            <div class="flag-box">
+                <img src="${c.flagImage}" alt="${c.name} flag" onerror="this.style.display='none';">
+            </div>
+            <div class="tabs">
+                <button class="active" onclick="showFlag(${i},this)">🏳️ Flag</button>
+                <button onclick="showCapital(${i},this)">🏙️ Capital</button>
+                <button onclick="showPeople(${i},this)">🧑 People</button>
+            </div>
+            <div class="panel" id="panel${i}">
+                <h4>${c.name}</h4>
+                <p>🏳️ This is the flag of <b>${c.name}</b>.</p>
+                  </div>
+               `;
+        grid.appendChild(card);
+    });
+}
+
+function showFlag(i, btn) {
+    setActive(btn);
+    let c = countries[i];
+    document.getElementById("panel"+i).innerHTML = `
+        <div style="font-size:65px">${c.emoji}</div>
+        <h4>${c.name}</h4>
+        <p>🏳️ Country Name: <b>${c.name}</b></p>
+          `;
+}
+
+function showCapital(i, btn) {
+    setActive(btn);
+    let c = countries[i];
+    document.getElementById("panel"+i).innerHTML = `
+        <div class="visual">
+            <img src="${c.capitalImage}" alt="${c.capital}" onerror="this.style.display='none';this.parentElement.innerHTML='<div style=display:flex;align-items:center;justify-content:center;height:100%;font-size:70px>${c.cityEmoji}</div>'">
+        </div>
+        <h4>🏙️ ${c.capital}</h4>
+        <p>Capital city of <b>${c.name}</b></p>
+           `;
+}
+
+function showPeople(i, btn) {
+    setActive(btn);
+    let c = countries[i];
+    document.getElementById("panel"+i).innerHTML = `
+        <div class="visual">
+            <img src="${c.peopleImage}" alt="${c.nationality} people" onerror="this.style.display='none';">
+        </div>
+        <h4>🧑 ${c.nationality}</h4>
+        <p>People from <b>${c.name}</b> are called <b>${c.nationality}</b>.</p>
+        <p>Example: <b>She is ${c.nationality}.</b></p>
+  `;
+}
+
+function setActive(btn) {
+    let tabs = btn.parentElement.querySelectorAll("button");
+    tabs.forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+}
+
+function searchCountry() {
+    let text = document.getElementById("search").value.toLowerCase();
+    let type = document.getElementById("filter").value;
+    document.querySelectorAll(".country-card").forEach((card, i) => {
+        let c = countries[i];
+        let data = type === "country" ? c.name : type === "capital" ? c.capital : type === "nationality" ? c.nationality : `${c.name} ${c.capital} ${c.nationality}`;
+        card.style.display = data.toLowerCase().includes(text) ? "block" : "none";
+    });
+}
+
+function createFlashcards() {
+    let grid = document.getElementById("flashGrid");
+    if(!grid) return;
+    countries.forEach(c => {
+        let card = document.createElement("div");
+        card.className = "flashcard";
+        card.onclick = () => card.classList.toggle("flipped");
+        card.innerHTML = `
+            <div class="flash-inner">
+                <div class="face front">
+                    <div style="font-size:65px">${c.emoji}</div>
+                    <h3>${c.name}</h3>
+                    <small>Click to Flip ↻</small>
+                </div>
+                <div class="face back">
+                    <div style="font-size:45px">🏙️ 🧑</div>
+                    <h3>${c.nationality}</h3>
+                    <p>Capital: <b>${c.capital}</b></p>
+                    <small>Click to Flip ↻</small>
+                </div>
+            </div>
+        `;
+        grid.appendChild(card);
+    });
+}
+
+
+/* ASSESSMENT & INTERACTION LOGIC */
+let assessmentScore = 0;
+let answeredQuestions = 0;
+let completedQuestions = {};
+
+function checkAnswer(button, correct, questionNumber) {
+    if(completedQuestions[questionNumber]) return;
+    completedQuestions[questionNumber] = true;
+    answeredQuestions++;
+
+    let parent = button.parentElement;
+    let options = parent.querySelectorAll(".quiz-option");
+
+    if(correct) {
+        button.classList.add("correct");
+        assessmentScore++;
+    } else {
+        button.classList.add("wrong");
+    }
+
+    options.forEach(option => {
+        let onclickText = option.getAttribute("onclick") || "";
+        if(onclickText.includes("true")) {
+            option.classList.add("correct");
+            if(!option.innerHTML.includes("✓")) {
+                option.innerHTML += " * ";
+            }
+        }
+        option.disabled = true;
+    });
+
+    document.getElementById("assessmentScore").innerText = assessmentScore + " / 5";
+    document.getElementById("assessmentProgress").style.width = ((answeredQuestions / 5) * 100) + "%";
+
+    let message = document.getElementById("assessmentMessage");
+    if(assessmentScore === 5) message.innerText = "🏆 Excellent! Perfect Score!";
+    else if(assessmentScore >= 4) message.innerText = "🌟 Very Good!";
+    else if(assessmentScore >= 3) message.innerText = "👍 Good Job!";
+    else message.innerText = "💪 Keep Practising!";
+}
+
+function resetAssessment() {
+    assessmentScore = 0;
+    answeredQuestions = 0;
+    completedQuestions = {};
+    document.getElementById("assessmentScore").innerText = "0 / 5";
+    document.getElementById("assessmentMessage").innerText = "Let's start! 🚀";
+    document.getElementById("assessmentProgress").style.width = "0%";
+    document.querySelectorAll(".quiz-option").forEach(button => {
+        button.classList.remove("correct", "wrong");
+        button.disabled = false;
+    });
+}
+
+/* CREATIVE COUNTRY CARD LOGIC */
+function createCountryCard() {
+    let country = document.getElementById("createCountry").value.trim();
+    let nationality = document.getElementById("createNationality").value.trim();
+    let capital = document.getElementById("createCapital").value.trim();
+    let fact = document.getElementById("createFact").value.trim();
+
+    if(!country || !nationality || !capital || !fact) {
+        alert("Please complete all fields! ✏️");
+        return;
+    }
+
+    document.getElementById("resultCountry").innerText = country;
+    document.getElementById("resultNationality").innerText = nationality;
+    document.getElementById("resultCapital").innerText = capital;
+    document.getElementById("resultFact").innerText = fact;
+
+    let flag = "🌏";
+    let lowerCountry = country.toLowerCase();
+    if(lowerCountry.includes("myanmar")) flag = "🇲🇲";
+    else if(lowerCountry.includes("thailand")) flag = "🇹🇭";
+    else if(lowerCountry.includes("malaysia")) flag = "🇲🇾";
+    else if(lowerCountry.includes("vietnam")) flag = "🇻🇳";
+    else if(lowerCountry.includes("indonesia")) flag = "🇮🇩";
+    else if(lowerCountry.includes("singapore")) flag = "🇸🇬";
+    else if(lowerCountry.includes("cambodia")) flag = "🇰🇭";
+    else if(lowerCountry.includes("philippines")) flag = "🇵🇭";
+
+    document.getElementById("resultFlag").innerText = flag;
+
+    let result = document.getElementById("creationResult");
+    result.style.display = "block";
+    result.style.animation = "none";
+    setTimeout(() => { result.style.animation = "cardAppear .7s ease"; }, 20);
+
+    celebrate();
+}
+
+function clearCountryCard() {
+    document.getElementById("createCountry").value = "";
+    document.getElementById("createNationality").value = "";
+    document.getElementById("createCapital").value = "";
+    document.getElementById("createFact").value = "";
+    document.getElementById("creationResult").style.display = "none";
+}
+
+
+function createMiniConfetti() {
+    for(let i=0; i<15; i++) {
+        let particle = document.createElement("div");
+        particle.className = "particle";
+        particle.style.left = (Math.random() * 100) + "vw";
+        particle.style.background = ["#4f46e5", "#06b6d4", "#facc15", "#22c55e", "#ef4444"][Math.floor(Math.random() * 5)];
+        document.body.appendChild(particle);
+        setTimeout(() => particle.remove(), 2500);
+    }
+}
+
+function assessmentCelebrate() {
+    for(let i=0; i<60; i++) {
+        let particle = document.createElement("div");
+        particle.className = "particle";
+        particle.style.left = Math.random()*100 + "vw";
+        particle.style.background = ["#ff4d6d", "#ffd166", "#06d6a0", "#4cc9f0", "#a78bfa"][Math.floor(Math.random()*5)];
+        document.body.appendChild(particle);
+        setTimeout(() => particle.remove(), 3000);
+    }
+}
+
+function toggleDark() {
+    document.body.classList.toggle("dark");
+}
+
+function scrollToID(id) {
+    document.getElementById(id).scrollIntoView({ behavior:"smooth" });
+}
+    /* QUIZ QUESTIONS (10 Questions) */
+const questions = [
+  ["What is the capital of Vietnam?", ["Hanoi", "Bangkok", "Manila"], 0],
+  ["What is a person from Brunei Darussalam called?", ["Thai", "Bruneian", "Filipino"], 1],
+  ["Kuala Lumpur is the capital of...", ["Malaysia", "Indonesia", "Cambodia"], 0],
+  ["What is the nationality of Thailand?", ["Thai", "Vietnamese", "Laotian"], 0],
+  ["The capital of Myanmar is...", ["Yangon", "Nay Pyi Taw", "Mandalay"], 1],
+  ["A person from Cambodia is...", ["Cambodian", "Malaysian", "Singaporean"], 0],
+  ["What is the capital of Singapore?", ["Singapore", "Jakarta", "Vientiane"], 0],
+  ["People from Vietnam are...", ["Vietnamese", "Indonesian", "Bruneian"], 0],
+  ["What is the capital of the Philippines?", ["Phnom Penh", "Manila", "Hanoi"], 1],
+  ["People from Malaysia are...", ["Malaysian", "Myanmar", "Filipino"], 0]
+];
+
+let score = 0;
+let answered = 0;
+
+/* CREATE QUIZ FUNCTION */
+function createQuiz() {
+  let box = document.getElementById("quiz");
+  if (!box) return;
+  box.innerHTML = "";
+
+  questions.forEach((q, index) => {
+    let div = document.createElement("div");
+    div.className = "question";
+    div.innerHTML = `<b>${index + 1}. ${q[0]}</b>`;
+
+    q[1].forEach((answer, j) => {
+      let button = document.createElement("button");
+      button.className = "btn answer";
+      button.innerText = answer;
+
+      button.onclick = () => {
+        if (div.dataset.done) return;
+        div.dataset.done = "yes";
+        answered++;
+
+        if (j === q[2]) {
+          score++;
+          button.classList.add("correct");
+        } else {
+          button.classList.add("wrong");
+          div.querySelectorAll(".answer")[q[2]].classList.add("correct");
+        }
+
+        document.getElementById("score").innerText = `Score: ${score} / ${questions.length}`;
+        document.getElementById("progress").style.width = (answered / questions.length * 100) + "%";
+      };
+
+      div.appendChild(button);
+    });
+
+    box.appendChild(div);
+  });
+}
+
+/* RESET QUIZ FUNCTION */
+function resetQuiz() {
+  score = 0;
+  answered = 0;
+  let scoreEl = document.getElementById("score");
+  let progressEl = document.getElementById("progress");
+  if (scoreEl) scoreEl.innerText = "Score: 0 / 10";
+  if (progressEl) progressEl.style.width = "0%";
+  createQuiz();
+}
+/* CELEBRATION EFFECT */
+function celebrate() {
+    const colors = ["#ff4d6d", "#ffd166", "#06d6a0", "#4cc9f0", "#ffffff", "#a78bfa", "#ff9f1c"];
+    
+    for (let i = 0; i < 80; i++) {
+        let p = document.createElement("div");
+        p.className = "particle";
+        
+        // Random Position & Speed
+        p.style.left = Math.random() * 100 + "vw";
+        p.style.animationDuration = (1.5 + Math.random() * 2) + "s";
+        p.style.animationDelay = (Math.random() * 0.3) + "s";
+        
+        // Random Color
+        p.style.background = colors[Math.floor(Math.random() * colors.length)];
+        
+        // Random Size
+        let size = (6 + Math.random() * 8) + "px";
+        p.style.width = size;
+        p.style.height = size;
+
+        document.body.appendChild(p);
+
+        // Remove element after animation finishes
+        setTimeout(() => {
+            p.remove();
+        }, 4000);
+    }
+}
+// Script ရဲ့ အောက်ဆုံး Initializer နေရာမှာ createQuiz() ကို ခေါ်ပေးထားရပါမယ်:
+createCards();
+createFlashcards();
+createQuiz(); // <-- ဒီနေရာတွင် ခေါ်ပေးပါ
+
+
+</script>
+
+<h3>Quick Vocabulary Game</h3>
+<div class="quick-game">
+
+    <h3 class="quick-title">
+        🎮 Quick Vocabulary Game
+    </h3>
+
+    <p class="quick-subtitle">
+        Click each card to reveal the sentence!
+        <br>
+        <b>Look → Think → Click → Speak</b>
+    </p>
+
+    <div class="quick-cards">
+
+        <div class="quick-card"
+             onclick="this.classList.toggle('show')">
+
+            <span class="big-emoji">🇲🇲</span>
+
+            <h3>Myanmar</h3>
+
+            <p>Click to discover ✨</p>
+
+            <div class="quick-answer">
+                <hr>
+                <b>Nationality:</b> Myanmar
+                <br>
+                <b>Capital:</b> Nay Pyi Taw
+                <br><br>
+
+                <b>
+                    I am from Myanmar.
+                </b>
+            </div>
+
+        </div>
+
+
+        <div class="quick-card"
+             onclick="this.classList.toggle('show')">
+
+            <span class="big-emoji">🇹🇭</span>
+
+            <h3>Thailand</h3>
+
+            <p>Click to discover ✨</p>
+
+            <div class="quick-answer">
+                <hr>
+                <b>Nationality:</b> Thai
+                <br>
+                <b>Capital:</b> Bangkok
+                <br><br>
+
+                <b>
+                    She is Thai.
+                </b>
+            </div>
+
+        </div>
+
+
+        <div class="quick-card"
+             onclick="this.classList.toggle('show')">
+
+            <span class="big-emoji">🇲🇾</span>
+
+            <h3>Malaysia</h3>
+
+            <p>Click to discover ✨</p>
+
+            <div class="quick-answer">
+                <hr>
+                <b>Nationality:</b> Malaysian
+                <br>
+                <b>Capital:</b> Kuala Lumpur
+                <br><br>
+
+                <b>
+                    He is Malaysian.
+                </b>
+            </div>
+
+        </div>
+
+
+        <div class="quick-card"
+             onclick="this.classList.toggle('show')">
+
+            <span class="big-emoji">🇻🇳</span>
+
+            <h3>Vietnam</h3>
+
+            <p>Click to discover ✨</p>
+
+            <div class="quick-answer">
+                <hr>
+                <b>Nationality:</b> Vietnamese
+                <br>
+                <b>Capital:</b> Hanoi
+                <br><br>
+
+                <b>
+                    They are Vietnamese.
+                </b>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+<section id="assessment">
+
+<div class="assessment-box">
+
+<h2 class="assessment-heading">
+🎯 Vocabulary Challenge
+</h2>
+
+<p style="text-align:center">
+Test your knowledge of
+<strong>Countries, Capitals & Nationalities</strong>
+</p>
+
+
+<div class="score-board">
+
+<div class="score-number"
+     id="assessmentScore">
+0 / 5
+</div>
+
+<div class="score-message"
+     id="assessmentMessage">
+Let's start! 🚀
+</div>
+
+<div class="progress-container">
+
+<div class="progress-fill"
+     id="assessmentProgress">
+</div>
+
+</div>
+
+</div>
+
+
+<div class="question-card">
+
+<p>
+<span class="question-number">1</span>
+
+<strong>
+What is the capital of Vietnam?
+</strong>
+</p>
+
+<button class="quiz-option"
+onclick="checkAnswer(this,false,1)">
+A. Manila
+</button>
+
+<button class="quiz-option"
+onclick="checkAnswer(this,false,1)">
+B. Bangkok
+</button>
+
+<button class="quiz-option"
+onclick="checkAnswer(this,true,1)">
+C. Hanoi
+</button>
+
+</div>
+
+
+<div class="question-card">
+
+<p>
+<span class="question-number">2</span>
+
+<strong>
+Where is Kuala Lumpur?
+</strong>
+</p>
+
+<button class="quiz-option"
+onclick="checkAnswer(this,false,2)">
+A. Thailand
+</button>
+
+<button class="quiz-option"
+onclick="checkAnswer(this,true,2)">
+B. Malaysia
+</button>
+
+<button class="quiz-option"
+onclick="checkAnswer(this,false,2)">
+C. Lao PDR
+</button>
+
+</div>
+
+
+<div class="question-card">
+
+<p>
+<span class="question-number">3</span>
+
+<strong>
+What is a citizen of Brunei
+Darussalam called?
+</strong>
+</p>
+
+<button class="quiz-option"
+onclick="checkAnswer(this,true,3)">
+A. Bruneian
+</button>
+
+<button class="quiz-option"
+onclick="checkAnswer(this,false,3)">
+B. Thai
+</button>
+
+<button class="quiz-option"
+onclick="checkAnswer(this,false,3)">
+C. Singaporean
+</button>
+
+</div>
+
+
+<div class="question-card">
+
+<p>
+<span class="question-number">4</span>
+
+<strong>
+Which country is next to Myanmar?
+</strong>
+</p>
+
+<button class="quiz-option"
+onclick="checkAnswer(this,true,4)">
+A. Thailand
+</button>
+
+<button class="quiz-option"
+onclick="checkAnswer(this,false,4)">
+B. Singapore
+</button>
+
+<button class="quiz-option"
+onclick="checkAnswer(this,false,4)">
+C. The Philippines
+</button>
+
+</div>
+
+
+<div class="question-card">
+
+<p>
+<span class="question-number">5</span>
+
+<strong>
+Which country's flag has a triangle?
+</strong>
+</p>
+
+<button class="quiz-option"
+onclick="checkAnswer(this,false,5)">
+A. Vietnam
+</button>
+
+<button class="quiz-option"
+onclick="checkAnswer(this,false,5)">
+B. Indonesia
+</button>
+
+<button class="quiz-option"
+onclick="checkAnswer(this,true,5)">
+C. The Philippines
+</button>
+
+</div>
+
+
+<div style="text-align:center">
+
+<button class="btn"
+onclick="resetAssessment()">
+🔄 Try Again
+</button>
+
+<button class="btn"
+onclick="celebrate()">
+🎉 Finish
+</button>
+
+</div>
+
+</div>
+
+</section>
+<section id="creation">
+
+<div class="creative-task">
+
+<h2>
+🎨 Create Your ASEAN Country Card
+</h2>
+
+<p class="creation-intro">
+
+Choose one country and create your own
+interactive country card!
+
+<br>
+
+<strong>
+Think → Create → Design → Present
+</strong>
+
+</p>
+
+
+<div class="creation-grid">
+
+<div class="creation-step">
+
+<span class="creation-icon">
+🌏
+</span>
+
+<h3>Step 1</h3>
+
+<strong>Choose a Country</strong>
+
+<p>
+Myanmar, Thailand, Malaysia,
+Vietnam...
+</p>
+
+</div>
+
+
+<div class="creation-step">
+
+<span class="creation-icon">
+🏳️
+</span>
+
+<h3>Step 2</h3>
+
+<strong>Add the Flag</strong>
+
+<p>
+Draw or insert the country's flag.
+</p>
+
+</div>
+
+
+<div class="creation-step">
+
+<span class="creation-icon">
+🏙️
+</span>
+
+<h3>Step 3</h3>
+
+<strong>Add the Capital</strong>
+
+<p>
+Write the capital city.
+</p>
+
+</div>
+
+
+<div class="creation-step">
+
+<span class="creation-icon">
+🧑
+</span>
+
+<h3>Step 4</h3>
+
+<strong>Add Nationality</strong>
+
+<p>
+Write the nationality.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="creation-form">
+
+<h3>
+✨ Design Your Country Card
+</h3>
+
+
+<label>
+🌏 Country
+</label>
+
+<input
+id="createCountry"
+placeholder="e.g. Myanmar"
+>
+
+
+<label>
+🧑 Nationality
+</label>
+
+<input
+id="createNationality"
+placeholder="e.g. Myanmar"
+>
+
+
+<label>
+🏙️ Capital
+</label>
+
+<input
+id="createCapital"
+placeholder="e.g. Nay Pyi Taw"
+>
+
+
+<label>
+💡 Interesting Fact
+</label>
+
+<textarea
+id="createFact"
+placeholder="Write one interesting fact..."
+></textarea>
+<div style="text-align:center">
+
+<button
+class="btn"
+onclick="createCountryCard()"
+>
+✨ Create My Card
+</button>
+
+<button
+class="btn"
+onclick="clearCountryCard()"
+>
+🔄 Clear
+</button>
+
+</div>
+
+</div>
+
+
+<div
+class="creation-result"
+id="creationResult"
+>
+
+<div
+class="country-result-flag"
+id="resultFlag"
+>
+🌏
+</div>
+
+<h3 id="resultCountry">
+My Country
+</h3>
+
+<p>
+🧑 <strong>Nationality:</strong>
+<span id="resultNationality"></span>
+</p>
+
+<p>
+🏙️ <strong>Capital:</strong>
+<span id="resultCapital"></span>
+</p>
+
+<div class="fact-box">
+
+💡
+<strong>Interesting Fact</strong>
+
+<p id="resultFact"></p>
+
+</div>
+</section>
+</main>
+
+<footer>
+Grade 6 English,
+Interactive teaching & assessment resource
+</footer>
+
+</body>
+</html>
+
